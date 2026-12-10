@@ -1,1 +1,9 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.mirsaiszoda.twa",
+        "sha256_cert_fingerprints": ["E4:06:69:88:84:FB:3C:AE:BD:E1:09:25:38:2A:30:CE:EC:19:FB:3B:3D:33:E8:4F:96:2F:C9:59:1C:08:07:60"]
+      }
+    }]
 
