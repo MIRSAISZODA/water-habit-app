@@ -1,0 +1,15 @@
+{
+  "name": "HydroHabit — Water & Habit Tracker",
+  "short_name": "HydroHabit",
+  "start_url": "/water-habit-app/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0284c7",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3105/3105807.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
